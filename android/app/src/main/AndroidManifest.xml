@@ -6,7 +6,8 @@
     <application
         android:label="smartkasir_app"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        <uses-permission android:name="android.permission.CAMERA">
         <activity
             android:name=".MainActivity"
             android:exported="true"

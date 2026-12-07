@@ -173,10 +173,12 @@ class _FormKaryawanPageState extends State<FormKaryawanPage> {
                   fillColor: Colors.white,
                 ),
                 validator: (val) {
-                  if (val == null || val.trim().isEmpty)
+                  if (val == null || val.trim().isEmpty) {
                     return 'Nama karyawan wajib diisi!';
-                  if (val.trim().length < 3)
+                  }
+                  if (val.trim().length < 3) {
                     return 'Nama karyawan minimal 3 karakter!';
+                  }
                   return null;
                 },
               ),
@@ -202,10 +204,12 @@ class _FormKaryawanPageState extends State<FormKaryawanPage> {
                   fillColor: Colors.white,
                 ),
                 validator: (val) {
-                  if (val == null || val.trim().isEmpty)
+                  if (val == null || val.trim().isEmpty) {
                     return 'PIN kasir wajib diisi!';
-                  if (val.trim().length != 6)
+                  }
+                  if (val.trim().length != 6) {
                     return 'PIN kasir harus tepat 6 digit angka!';
+                  }
                   return null;
                 },
               ),

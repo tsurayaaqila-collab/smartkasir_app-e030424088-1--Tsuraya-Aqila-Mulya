@@ -94,8 +94,8 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
                 shape: BoxShape.circle, // Bentuk wadah bulat/lingkaran sempurna
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(
-                      0.2,
+                    color: Colors.black.withValues(
+                      alpha: 0.2,
                     ), // Bayangan hitam semi-transparan
                     blurRadius: 15,
                     offset: const Offset(0, 5),
